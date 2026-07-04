@@ -1,0 +1,112 @@
+/* ==========================================================================
+   ARQUIVO DE ESTILOS (CSS)
+   Dica para ensinar: O CSS controla as cores, espaçamentos, fontes e layout.
+   ========================================================================== */
+
+/* 1. Resetando margens e aplicando uma fonte limpa em todo o documento */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Estilizando o fundo da tela inteira com um degradê moderno (Gradient) */
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* 3. Estilizando o cartão (Card) centralizado */
+.card-container {
+    background-color: #ffffff;
+    max-width: 500px;
+    width: 100%;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+/* Pequeno efeito para o card se mover levemente se passarem o mouse */
+.card-container:hover {
+    transform: translateY(-2px);
+}
+
+/* 4. Elementos de texto de cabeçalho */
+.tag {
+    display: inline-block;
+    background-color: #e2e8f0;
+    color: #475569;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    color: #1e293b;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* 5. A caixa onde a ideia sorteada vai aparecer */
+.box-ideia {
+    background-color: #f8fafc;
+    border-left: 5px solid #3b82f6; /* Barrinha azul estilosa na esquerda */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#texto-ideia {
+    color: #334155;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* 6. Estilizando o botão com efeitos de Hover (Passar o mouse) e Active (Clique) */
+#btn-gerar {
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+/* Quando o usuário passa o mouse em cima do botão */
+#btn-gerar:hover {
+    background-color: #2563eb;
+    box-shadow: 0 6px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Quando o usuário clica de fato no botão */
+#btn-gerar:active {
+    transform: scale(0.98);
+}

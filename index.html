@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Ideias para Projetos</title>
+    <!-- Passo 1: Linkando o arquivo CSS externo que vai dar estilo à nossa página -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- O Container principal serve para agrupar e centralizar o nosso conteúdo na tela -->
+    <div class="card-container">
+        <header>
+            <span class="tag">💡 Exemplo de Aula</span>
+            <h1>O que vamos programar hoje?</h1>
+            <p class="subtitle">Clique no botão abaixo para sortear uma ideia de projeto para praticar seus códigos.</p>
+        </header>
+
+        <!-- Esta área vai mudar dinamicamente através do nosso arquivo JavaScript -->
+        <div class="box-ideia">
+            <p id="texto-ideia">Clique no botão para gerar sua primeira ideia...</p>
+        </div>
+
+        <!-- O Botão que vai disparar a nossa função JavaScript através do clique -->
+        <button id="btn-gerar">Sortear Projeto 🚀</button>
+    </div>
+
+    <!-- Passo 2: Linkando o arquivo JavaScript no final do body para não travar o carregamento do HTML -->
+    <script src="script.js"></script>
+</body>
+</html>
